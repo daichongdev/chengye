@@ -1,8 +1,8 @@
-# 成页 CHENGYE
+# 成页 CHENGYE · AI PPT 生成与编辑工作台
 
 成页是一款对话式 AI PPT 工作台。给它一个主题、一份数据表，或一份需要更新的旧稿，就能在同一段对话里梳理逐页大纲、生成演示文稿、修改页面，最后导出可在 PowerPoint 或 WPS 中继续编辑的 PPTX。
 
-[进入成页工作台](https://ppt.daichongweb.com/workspace) · [浏览中文案例库](https://ppt.daichongweb.com/zh#examples)
+[成页产品介绍与 PPT 样稿](https://chengye.daichongweb.com/) · [进入成页工作台](https://ppt.daichongweb.com/workspace) · [浏览中文案例库](https://ppt.daichongweb.com/zh#examples)
 
 ## 功能特点
 
